@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; }
+nav { display: flex; gap: 24px; margin: 0 auto; max-width: 800px; padding: 24px; }
+main { margin: 24px auto 64px; max-width: 800px; padding: 0 24px; }
+img { display: block; height: auto; margin-top: 24px; max-width: 100%; }

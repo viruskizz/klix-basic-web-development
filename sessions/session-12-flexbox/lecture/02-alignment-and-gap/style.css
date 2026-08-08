@@ -1,0 +1,3 @@
+nav { align-items: center; display: flex; font-family: Arial, sans-serif; justify-content: space-between; padding: 24px; }
+nav div { display: flex; gap: 24px; }
+nav a { color: #166534; }

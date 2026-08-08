@@ -1,0 +1,4 @@
+* { box-sizing: border-box; }
+main { display: flex; gap: 24px; margin: 40px auto; max-width: 960px; padding: 0 20px; }
+main > * { background: #d1fae5; flex: 1; padding: 40px; }
+@media (max-width: 640px) { main { flex-direction: column; } }

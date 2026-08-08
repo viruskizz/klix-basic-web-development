@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title description">
+  <title id="title">Green Leaf Café illustration</title>
+  <desc id="description">A coffee cup beside green leaves on a cream background</desc>
+  <rect width="640" height="360" fill="#f7f2e8"/>
+  <circle cx="320" cy="180" r="120" fill="#d1fae5"/>
+  <path d="M242 145h150v72c0 45-34 78-75 78s-75-33-75-78z" fill="#fff" stroke="#14532d" stroke-width="10"/>
+  <path d="M392 163h18c55 0 55 76 0 76h-20" fill="none" stroke="#14532d" stroke-width="10"/>
+  <ellipse cx="317" cy="148" rx="67" ry="16" fill="#78350f"/>
+  <path d="M185 250c22-56 64-71 93-52-9 37-42 66-93 52zM455 104c-14 54-49 75-81 61 3-38 31-72 81-61z" fill="#22c55e"/>
+</svg>

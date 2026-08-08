@@ -1,0 +1,12 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 64px;
+}
+
+.button {
+  background: #166534;
+  color: white;
+  display: inline-block;
+  padding: 12px 20px;
+  text-decoration: none;
+}

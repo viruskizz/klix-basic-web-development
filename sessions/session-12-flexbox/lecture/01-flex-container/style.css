@@ -1,0 +1,2 @@
+.row { display: flex; }
+.row div { background: #d1fae5; border: 1px solid #16a34a; padding: 24px; }

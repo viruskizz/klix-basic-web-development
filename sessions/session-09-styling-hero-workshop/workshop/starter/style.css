@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  /* TODO 1: เพิ่ม Font, Text Color และ Background Color */
+}
+
+.navigation {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 24px;
+  /* TODO 2: ใช้ Flexbox จัด Link และเพิ่ม Gap */
+}
+
+.navigation a {
+  /* TODO 3: กำหนดสีและนำเส้นใต้ Link ออก */
+}
+
+.hero {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 72px 24px;
+  /* TODO 4: เพิ่ม Background, Border Radius และ Text Alignment */
+}
+
+.hero h1 {
+  /* TODO 5: กำหนด Font Size, Color และ Margin */
+}
+
+.hero-image {
+  height: auto;
+  max-width: 100%;
+}
+
+.button {
+  display: inline-block;
+  /* TODO 6: ทำให้ Link ดูเป็น Button และเพิ่ม Hover State */
+}
+
+.section,
+.site-footer {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 56px 24px;
+}

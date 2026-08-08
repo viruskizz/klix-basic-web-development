@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { background: #f7f2e8; color: #243127; font-family: Arial, sans-serif; line-height: 1.6; margin: 0; }
+.section { margin: 0 auto; max-width: 1120px; padding: 72px 24px; }
+.eyebrow { color: #15803d; font-weight: 700; text-transform: uppercase; }
+.card-list { margin-top: 32px; }
+.card { background: white; /* TODO 3: เพิ่ม Border, Border Radius, Padding และ Shadow */ }
+.card img { height: 180px; object-fit: cover; width: 100%; }
+.card a { /* TODO 4: เพิ่ม Color และ Font Weight */ }
