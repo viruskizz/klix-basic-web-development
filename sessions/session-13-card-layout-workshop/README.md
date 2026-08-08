@@ -1,6 +1,6 @@
 # Session 13 — Workshop: Card Layout and Page Composition
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** รวม Hero, About, Card Section, CTA, Contact และ Footer เป็นหน้าเดียว
 
@@ -8,7 +8,7 @@
 
 ## Materials
 
-1. ทบทวน `lecture/01-flexbox-review/`
+1. ทบทวน `lecture/01-flexbox-review.html`
 2. ทำ Layout ใน `workshop/starter/`
 3. ตรวจ `workshop/solution/`
 

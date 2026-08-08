@@ -1,6 +1,6 @@
 # Session 02 — HTML Document Structure
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** สร้าง HTML Document มาตรฐานที่มี `doctype`, `html`, `head` และ `body`
 

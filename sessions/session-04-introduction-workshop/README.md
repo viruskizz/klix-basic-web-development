@@ -1,6 +1,6 @@
 # Session 04 — Workshop: Introduction Section
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** นำ HTML Structure และ Text Content มาประกอบเป็น Introduction Section
 

@@ -1,6 +1,6 @@
 # Session 09 — Workshop: Styling Hero Section
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** ใช้ CSS Fundamentals ตกแต่ง Navigation และ Hero
 
@@ -8,7 +8,7 @@
 
 ## Materials
 
-1. ทบทวน `lecture/01-css-review/`
+1. ทบทวน `lecture/01-css-review.html`
 2. เติม TODO ใน `workshop/starter/style.css`
 3. ตรวจผลกับ `workshop/solution/`
 

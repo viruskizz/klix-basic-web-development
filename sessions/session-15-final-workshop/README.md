@@ -1,6 +1,6 @@
 # Session 15 — Final Workshop: Review, Deploy and Showcase
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** ตรวจ Final Project เตรียม Folder และ Deploy ด้วย Netlify Manual Deployment
 

@@ -1,6 +1,6 @@
 # Session 14 — Workshop: Responsive Landing Page
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** ปรับ Landing Page ให้ใช้งานได้บน Desktop และ Mobile
 
@@ -8,7 +8,7 @@
 
 ## Materials
 
-1. ดู `lecture/01-responsive-review/`
+1. ดู `lecture/01-responsive-review.html`
 2. เพิ่ม Flexible Sizing และ Media Query ใน `workshop/starter/`
 3. Resize Browser และเทียบ `workshop/solution/`
 

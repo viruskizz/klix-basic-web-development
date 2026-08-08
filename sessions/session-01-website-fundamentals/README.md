@@ -1,6 +1,6 @@
 # Session 01 — Website Fundamentals and Tools
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** เข้าใจความสัมพันธ์ระหว่าง Website Files, Browser, HTML และ CSS และเปิดหน้าเว็บแรกได้
 
@@ -9,7 +9,7 @@
 ## Lecture order
 
 1. `lecture/01-first-page.html` — เปิด HTML File แรก
-2. `lecture/02-html-and-css/` — ดูหน้าที่ของ HTML และ CSS
+2. `lecture/02-html-and-css.html` — ดูหน้าที่ของ HTML และ CSS
 
 เปิด `index.html` ของแต่ละตัวอย่าง แล้วทดลองแก้ข้อความ Save และ Refresh
 

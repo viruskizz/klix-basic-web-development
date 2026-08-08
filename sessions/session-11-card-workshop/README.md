@@ -1,6 +1,6 @@
 # Session 11 — Workshop: Card Component
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** สร้าง Card ที่รวม Image, Heading, Description และ Link
 
@@ -8,7 +8,7 @@
 
 ## Materials
 
-1. ดู `lecture/01-card-anatomy/`
+1. ดู `lecture/01-card-anatomy.html`
 2. ทำ TODO ใน `workshop/starter/`
 3. เปรียบเทียบกับ `workshop/solution/`
 

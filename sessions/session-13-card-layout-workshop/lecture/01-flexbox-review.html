@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox Review</title>
+    <style>
+      .layout {
+        align-items: center;
+        display: flex;
+        gap: 32px;
+        margin: 48px auto;
+        max-width: 960px;
+      }
+
+      .layout > * {
+        background: #ecfdf5;
+        flex: 1;
+        padding: 48px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Flexbox Review</h1>
+    <main class="layout">
+      <section>Text Column</section>
+      <aside>Image Column</aside>
+    </main>
+  </body>
+</html>

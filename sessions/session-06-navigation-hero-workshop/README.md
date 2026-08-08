@@ -1,6 +1,6 @@
 # Session 06 — Workshop: Navigation and Hero
 
-> Open a standalone lecture .html file directly. For examples with CSS or images, open the index.html inside its folder. Save and refresh after every change.
+> Open a standalone lecture .html file directly. Only examples with local images keep an index.html inside a folder. Save and refresh after every change.
 
 **Objective:** สร้าง Navigation และ Hero ที่เชื่อมไปยังส่วนต่าง ๆ ของหน้า
 
